@@ -198,7 +198,7 @@
     "checking_note": "match Transfer by block logIndex, not logs-array position"
   },
   {
-    "date_utc": "2026-12-14",
+    "date_utc": "2026-12-13",
     "what": "workday-agent readiness audit",
     "amount_usdc": 0.005,
     "amount_native": 5000,
@@ -216,7 +216,7 @@
     "checking_note": "match Transfer by block logIndex, not logs-array position"
   },
   {
-    "date_utc": "2026-12-14",
+    "date_utc": "2026-12-13",
     "what": "Grey Ridge Signals extract",
     "amount_usdc": 0.003,
     "amount_native": 3000,
@@ -234,7 +234,7 @@
     "checking_note": "match Transfer by block logIndex, not logs-array position"
   },
   {
-    "date_utc": "2026-12-14",
+    "date_utc": "2026-12-13",
     "what": "Rooms broker snapshot, signed receipt",
     "amount_usdc": 0.002,
     "amount_native": 2000,
